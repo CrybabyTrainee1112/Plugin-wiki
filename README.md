@@ -19,7 +19,7 @@ This Spigot plugin adds a variety of amazing superpowers through the Spigot API,
 - [Tips & Tricks](#-tips--tricks)
 - [Contributing](#-contributing)
 - [License](#-license)
-
+- [The end update](./THE_END_UPDATE_EN.md)
 ---
 
 ## ⚡ Features
