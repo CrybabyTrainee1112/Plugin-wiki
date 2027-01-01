@@ -10,9 +10,6 @@ This Spigot plugin adds a variety of amazing superpowers through the Spigot API,
 ---
 
 ## 📋 Table of Contents
-- [Features](#-features)
-- [Installation](#-installation)
-- [Commands](#-commands)
 - [Available Powers](#-available-powers)
 - [Combo Skills](./combo.md)
 - [Team](./team.md)
