@@ -14,7 +14,7 @@ This Spigot plugin adds a variety of amazing superpowers through the Spigot API,
 
 # Handbook of Strength
 
-A player guide to MagicAbilities: the basics and 30 powers in alphabetical order.
+A player guide to MagicAbilities: the basics and 35 powers in alphabetical order. Numbers come from source **v38** (with the latest fixes) and default settings.
 
 ## Getting started
 
@@ -48,7 +48,7 @@ The **Activation** column in each table uses the default binds. "Slot 3 + Left-c
 | Item | Source | Used for |
 |---|---|---|
 | Resonant Core | Warden (50%) | Sound, Shockwave |
-| Heart of Flame | Flame Specter boss in Nether Fortresses | Demon, Meteor Lord (Fire, Phoenix and Demon Lord also use it but are not in this handbook yet) |
+| Heart of Flame | Flame Specter boss in Nether Fortresses | Demon, Fire, Meteor Lord (Phoenix and Demon Lord also use it but are not in this handbook yet) |
 
 The top damage dealer gets the item. Hold it and right-click while using the matching power. The tier is saved even if you switch powers and come back, and adds 2 hearts.
 
@@ -61,35 +61,40 @@ The top damage dealer gets the item. Hold it and right-click while using the mat
 | Power | Skills | Tier II |
 |---|---|---|
 | [Air](#1-air) | 8 | No |
-| [Blood](#2-blood) | 5 | No |
-| [Cosmic](#3-cosmic) | 6 | No |
-| [Crystal](#4-crystal) | 5 | No |
-| [Cultivator](#5-cultivator) | 6 | 6 realms (XP) |
-| [Curseweaver](#6-curseweaver) | 4 | No |
-| [Death](#7-death) | 6 | No |
-| [Demon](#8-demon) | 6 | **Yes** (Heart of Flame) |
-| [Earth](#9-earth) | 5 | No |
-| [Gambler](#10-gambler) | 6 | No |
-| [Gravity](#11-gravity) | 6 | No |
-| [HuaShan](#12-huashan) | 11 | Skills unlock by XP |
-| [Ice](#13-ice) | 7 | No |
-| [Ice Dragon](#14-ice-dragon) | 6 | No |
-| [Magnetic](#15-magnetic) | 6 | No |
-| [Meteor Lord](#16-meteor-lord) | 6 | **Yes** (Heart of Flame) |
-| [Nature](#17-nature) | 5 | No |
-| [Poison](#18-poison) | 8 | No |
-| [Puppeteer](#19-puppeteer) | 8 | No |
-| [Shockwave](#20-shockwave) | 7 | **Yes** (Resonant Core) |
-| [Shogun](#21-shogun) | 3 | No |
-| [Snowparting Blade](#22-snowparting-blade) | 4 | No |
-| [Sound](#23-sound) | 6 | **Yes** (Resonant Core) |
-| [Spike](#24-spike) | 5 | No |
-| [The End](#25-the-end) | 6 | No |
-| [Thunder God](#26-thunder-god) | 5 | No |
-| [Twilight Mirage](#27-twilight-mirage) | 5 | No |
-| [Water](#28-water) | 7 | No |
-| [Wither](#29-wither) | 6 | No |
-| [Wood Dragon](#30-wood-dragon) | 6 | No |
+| [Assassin](#2-assassin) | 7 | No |
+| [Blood](#3-blood) | 5 | No |
+| [Cosmic](#4-cosmic) | 6 | No |
+| [Crystal](#5-crystal) | 5 | No |
+| [Cultivator](#6-cultivator) | 6 | 6 realms (XP) |
+| [Curseweaver](#7-curseweaver) | 4 | No |
+| [Death](#8-death) | 6 | No |
+| [Demon](#9-demon) | 6 | **Yes** (Heart of Flame) |
+| [Earth](#10-earth) | 5 | No |
+| [Fire](#11-fire) | 7 | **Yes** (Heart of Flame) |
+| [Gambler](#12-gambler) | 6 | No |
+| [Gravity](#13-gravity) | 6 | No |
+| [HuaShan](#14-huashan) | 11 | Skills unlock by XP |
+| [Ice](#15-ice) | 7 | No |
+| [Ice Dragon](#16-ice-dragon) | 6 | No |
+| [Lightning](#17-lightning) | 6 | No |
+| [Magnetic](#18-magnetic) | 6 | No |
+| [Meteor Lord](#19-meteor-lord) | 6 | **Yes** (Heart of Flame) |
+| [Nature](#20-nature) | 5 | No |
+| [Poison](#21-poison) | 8 | No |
+| [Puppeteer](#22-puppeteer) | 8 | No |
+| [Shockwave](#23-shockwave) | 7 | **Yes** (Resonant Core) |
+| [Shogun](#24-shogun) | 3 | No |
+| [Snowparting Blade](#25-snowparting-blade) | 4 | No |
+| [Sound](#26-sound) | 6 | **Yes** (Resonant Core) |
+| [Spike](#27-spike) | 5 | No |
+| [The End](#28-the-end) | 6 | No |
+| [Thunder God](#29-thunder-god) | 5 | No |
+| [Twilight Mirage](#30-twilight-mirage) | 5 | No |
+| [Vampire](#31-vampire) | 8 | No |
+| [Water](#32-water) | 7 | No |
+| [Wind](#33-wind) | 6 | No |
+| [Wither](#34-wither) | 6 | No |
+| [Wood Dragon](#35-wood-dragon) | 6 | No |
 
 ---
 
@@ -106,11 +111,29 @@ The top damage dealer gets the item. Hold it and right-click while using the mat
 | Slot 7 + **Sneak** | Supersonic Step | 3 blinks in a row, 5 blocks each | 5 per blink, within 2 blocks | 8s |
 | Slot 8 + Left-click | ATMOSPHERIC COLLAPSE (ultimate, costs 22 XP points) | Pulls enemies within 12 blocks for 2.5s then explodes: launch, blindness, slow | Pull 1.5 per tick; blast 10–35 | 120s |
 
-- **Passive:** Speed II; no fall damage; 2 extra mid-air jumps (needs testing); 30% chance when hit to blow the attacker away (3s cooldown).
+- **Passive:** Speed II; no fall damage; 2 extra mid-air jumps (press jump while airborne; needs a 1.21.2+ client); 30% chance when hit to blow the attacker away (3s cooldown).
 - **Special form:** Compression Field.
 - **Level up:** none.
 
-## 2. Blood
+## 2. Assassin
+
+Built around **death marks**: up to 3 on a target, each lasting 8s.
+
+| Activation | Skill | Description | Damage | Cooldown |
+|---|---|---|---|---|
+| Slot 1 + Left-click | Shadow Dash | Dash 7 blocks, cutting and marking enemies on the way | 6 | 6s |
+| Slot 2 + Left-click | Shadow Hook | Aim at an enemy (16 blocks): appear behind it and mark it. Aim at a block: pull yourself there | 5 | 8s |
+| Slot 3 + Left-click | Smoke Bomb | Radius-4 smoke: enemies blinded and slowed 3s; you turn invisible for 4s with Speed II | 0 | 16s |
+| Slot 4 + Left-click | Death Mark | Puts all 3 marks on a target (20 blocks) and makes it glow | 0 | 14s |
+| Slot 5 + Left-click | Execute | Finisher within 4.5 blocks that spends the marks; a kill resets Dash and Hook | 8 + 3 per mark, +6 if the target is at ≤30% HP (max 23) | 9s |
+| Slot 6 + Left-click | Shadow Counter | 2s stance: the next hit is cancelled and you appear behind the attacker | 8 | 18s |
+| **Sneak** (any slot) | Nightfall (ultimate, costs 30 XP points) | Marks every enemy within 10 blocks, you vanish, 1s later all are cut | 10 + 3 per mark (13–19) | 70s |
+
+- **Passive:** normal hits add 1 mark; ×1.25 from behind, ×1.75 from stealth; no fall damage.
+- **Special form:** stealth.
+- **Level up:** none.
+
+## 3. Blood
 
 | Activation | Skill | Description | HP cost | Damage | Cooldown |
 |---|---|---|---|---|---|
@@ -124,7 +147,7 @@ The top damage dealer gets the item. Hold it and right-click while using the mat
 - **Special form:** the more HP you lose, the harder you hit.
 - **Level up:** none.
 
-## 3. Cosmic
+## 4. Cosmic
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -138,7 +161,7 @@ The top damage dealer gets the item. Hold it and right-click while using the mat
 - **Passive:** none.
 - **Special form / level up:** none.
 
-## 4. Crystal
+## 5. Crystal
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -152,7 +175,7 @@ The top damage dealer gets the item. Hold it and right-click while using the mat
 - **Special form:** "shards": Shell, Spire and Prison give 1, Field gives 2, each making Resonance Shatter stronger.
 - **Level up:** none.
 
-## 5. Cultivator
+## 6. Cultivator
 
 Your realm rises with your total XP. Each new realm unlocks a skill, adds 2 max HP and strengthens Sword Qi.
 
@@ -170,7 +193,7 @@ Your realm rises with your total XP. Each new realm unlocks a skill, adds 2 max 
 - **Special form:** sealed targets take 20% more from Sword Qi, flying swords and the verdict.
 - **Level up:** 6 realms, reached by collecting XP (10 / 20 / 30 / 40 / 50). Up to +10 HP.
 
-## 6. Curseweaver
+## 7. Curseweaver
 
 | Activation | Skill | Description | Damage | Cooldown | Inside Domain |
 |---|---|---|---|---|---|
@@ -183,7 +206,7 @@ Your realm rises with your total XP. Each new realm unlocks a skill, adds 2 max 
 - **Special form:** while the Domain is open the other three skills recharge much faster (last column).
 - **Level up:** none.
 
-## 7. Death
+## 8. Death
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -197,7 +220,7 @@ Your realm rises with your total XP. Each new realm unlocks a skill, adds 2 max 
 - **Passive:** none.
 - **Special form / level up:** none.
 
-## 8. Demon
+## 9. Demon
 
 ### Tier I
 
@@ -233,7 +256,7 @@ Your realm rises with your total XP. Each new realm unlocks a skill, adds 2 max 
 
 **Note:** **Demon Lord** users are completely unaffected by Demon skills.
 
-## 9. Earth
+## 10. Earth
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -247,7 +270,40 @@ Your realm rises with your total XP. Each new realm unlocks a skill, adds 2 max 
 - **Special form:** Stone Fortress.
 - **Level up:** none.
 
-## 10. Gambler
+## 11. Fire
+
+### Tier I
+
+| Activation | Skill | Description | Damage | Cooldown |
+|---|---|---|---|---|
+| Slot 1 + Left-click | Fire Blast | Fireball, radius-2.5 burst, burns 5s | 10 (hitting a block: 8) | 2s |
+| Slot 2 + Left-click | Inferno Barrage | 7 fireballs in a fan | 6.5 each (hitting a block: 5.2) | 6s |
+| Slot 3 + Left-click | Flame Surge | Charge forward, leave a fire trail, burst at the end | Trail 4, burst 7 | 8s |
+| Slot 4 + Left-click | Divine Flame | 3.5s charge, then a large fire orb, burns 8s | 14.5–32 | 50s |
+| Slot 5 + Left-click | Meteor Strike | 5 meteors around the aim point (30 blocks) | 12 each | 40s |
+| Slot 6 + **Right-click** | Ember Shield | 4s fire ring around you, radius 2 | 2 per 0.25s (about half lands) | 22s |
+| Slot 7 + **Sneak** | Combustion Dash | Launch forward, ram and burn enemies | 7 | 10s |
+
+**Passive:** fire immunity; when hit, burns the attacker for 3 damage and raises a short 1.5s fire shield (4s cooldown).
+
+### Tier II (Fire II)
+
+**How to level up:** kill the **Flame Specter** boss, get the **Heart of Flame**, and **right-click** it while using Fire.
+
+| Skill | Activation | Change | Damage | Cooldown |
+|---|---|---|---|---|
+| Fire Blast II | Slot 1 + Left-click | 0.5s charge, a 34-block piercing sun beam that ends in a blast | Beam 19.6, blast about 10–16 | 1.6s |
+| Inferno Barrage II | Slot 2 + Left-click | 9 homing fire comets | About 10 each | 4.8s |
+| Flame Surge II | Slot 3 + Left-click | 10 fire pillars erupting in a line ahead | About 12.6 per pillar | 6.4s |
+| Divine Flame II | Slot 4 + Left-click | A small sun drags enemies in for 2.5s then collapses | Blast about 20–31, ring 7.7 | 40s |
+| Meteor Strike II | Slot 5 + Left-click | 1 giant meteor and 11 small ones | Giant about 22–34; small about 8–13 | 32s |
+| Ember Shield II | Slot 6 + **Right-click** | 6s shield plus 3 suns that shoot for 8s then burst | Shield 2.8; 7 per shot; burst about 18–28 | 17.6s |
+| Combustion Dash II | Slot 7 + **Sneak** | Adds a burning trail along the dash | 9.8; trail 5.6 per 0.5s | 8s |
+
+- The passive counter rises to 6; +4 max HP (2 hearts).
+- Tier II flames get through Fire Resistance (2 damage per second).
+
+## 12. Gambler
 
 Right-clicking chests, doors and the like still opens them unless you are sneaking.
 
@@ -284,7 +340,7 @@ Right-clicking chests, doors and the like still opens them unless you are sneaki
 - **Passive:** none. Buffs are lost on death.
 - **Level up:** none.
 
-## 11. Gravity
+## 13. Gravity
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -301,7 +357,7 @@ Space Collapse at the center: a 20 HP target takes about 20; a 500 HP target abo
 - **Special form:** reversed gravity (Reverse Gravity).
 - **Level up:** none.
 
-## 12. HuaShan
+## 14. HuaShan
 
 Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. New slots unlock at a total XP amount (XP is not spent).
 
@@ -323,7 +379,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - **Special form:** holding Sneak gives the second skill.
 - **Level up:** unlocks by XP (30 / 50 / 70 / 90 / 100), titles from Outer Disciple to Perfect Sword Intent.
 
-## 13. Ice
+## 15. Ice
 
 | Activation | Skill | Description | Damage (normal / frozen target) | Cooldown |
 |---|---|---|---|---|
@@ -339,7 +395,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - **Biome forms:** cold biomes ×1.8 damage, hot biomes ×0.3. **The power does not work in the Nether.**
 - **Level up:** none.
 
-## 14. Ice Dragon
+## 16. Ice Dragon
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -354,7 +410,24 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - **Special form:** Frost Armor.
 - **Level up:** none.
 
-## 15. Magnetic
+## 17. Lightning
+
+| Activation | Skill | Description | Damage | Cooldown |
+|---|---|---|---|---|
+| Slot 1 + melee hit on a target | Thunder Strike | A bolt hits the target (radius 3), then chains to up to 2 more | Bolt 6.5; each chain 9.5 | 8s |
+| Slot 2 + Left-click | Lightning Shot | Zigzag bolt, about 10 blocks | 11.5 | 12.5s |
+| Slot 2 + **Sneak** + left-click | Lightning Shot (long) | Same, about 21 blocks | 11.5 | 5s |
+| Slot 3 + Left-click | Plasma Field | 4s electric field of radius 3 around you, grants Speed | 3.5 per 0.5s, random arcs 6.5 | 22s |
+| Slot 4 + Left-click | Volt Dash | Teleport up to 40 blocks where you look | 0 | 14s |
+| Slot 5 + Left-click | Thunderclap | Knockback and heavy slow within 4 blocks, 6 bolts around you | 6.5 per bolt | 18s |
+| Slot 6 + Left-click | Ball Lightning | Slow orb for 4s, zaps enemies within 4 blocks, then explodes | Zap 5.5; explosion 6.5 per bolt | 28s |
+
+- **Passive:** immune to lightning and fire; enemies next to you are sometimes zapped for 3.5; when hit, that damage is cut by 25% and 9.5 is returned (8s cooldown).
+- **Countered by:** **Thunder God** users take no damage from Lightning skills.
+- **Special form:** hold Sneak for Lightning Shot.
+- **Level up:** none.
+
+## 18. Magnetic
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -369,7 +442,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - **Special form:** Polarity Swap has on/off states.
 - **Level up:** none.
 
-## 16. Meteor Lord
+## 19. Meteor Lord
 
 ### Tier I
 
@@ -385,7 +458,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 **Passive**
 - Immune to fire and lava.
 - Falls do no damage and cause a shockwave instead: 1.5 × fall damage (max 18), radius up to 3.
-- Enemies right next to you (1.5 blocks) burn and take 1 damage every 40s.
+- Enemies right next to you (1.5 blocks) burn and take 1 damage every 6s.
 
 ### Tier II (Meteor Lord II)
 
@@ -404,7 +477,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - Tier II flames burn through Fire Resistance (2 damage per second).
 - Max health +4 (2 hearts).
 
-## 17. Nature
+## 20. Nature
 
 | Activation | Skill | Description | Damage (normal / nature biome) | Cooldown |
 |---|---|---|---|---|
@@ -419,7 +492,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - **Biome form:** in forests, jungles, plains, taiga and savanna, Thorn Volley, Root Lance and Verdant Heal are stronger, and you get Strength I and regain 1 HP every 4s.
 - **Level up:** none.
 
-## 18. Poison
+## 21. Poison
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -436,7 +509,7 @@ Each hotbar slot has 2 skills: a normal left-click and **Sneak + left-click**. N
 - **Special form:** Acid Armor.
 - **Level up:** none.
 
-## 19. Puppeteer
+## 22. Puppeteer
 
 Most skills need you to **attach a string** to a target first (max 3 strings; they break beyond 20 blocks).
 
@@ -455,7 +528,7 @@ Most skills need you to **attach a string** to a target first (max 3 strings; th
 - **Special form:** the strung state (your back effect changes).
 - **Level up:** none.
 
-## 20. Shockwave
+## 23. Shockwave
 
 ### Tier I
 
@@ -488,7 +561,7 @@ Most skills need you to **attach a string** to a target first (max 3 strings; th
 - **Resonance Charge:** each counter gives 1 charge (max 3), each adding +20% damage to your next attack skill.
 - Counter: 2.8 damage, 3.2s cooldown. Max health +4 (2 hearts).
 
-## 21. Shogun
+## 24. Shogun
 
 2 of its 3 abilities need a **sword in hand**.
 
@@ -501,7 +574,7 @@ Most skills need you to **attach a string** to a target first (max 3 strings; th
 - **Passive:** Speed I, Jump Boost II, no fall damage.
 - **Special form / level up:** none.
 
-## 22. Snowparting Blade
+## 25. Snowparting Blade
 
 Every skill costs **XP**; every hit you land gives 1 XP back. A sidebar shows cooldowns and XP.
 
@@ -516,7 +589,7 @@ Every skill costs **XP**; every hit you land gives 1 XP back. A sidebar shows co
 - **Special form:** XP as a resource.
 - **Level up:** none. XP is only spent on skills.
 
-## 23. Sound
+## 26. Sound
 
 ### Tier I
 
@@ -547,12 +620,12 @@ Every skill costs **XP**; every hit you land gives 1 XP back. A sidebar shows co
 - New passive: detects enemy players making noise (running, swimming, jumping) within 20 blocks.
 - Max health +4 (2 hearts).
 
-## 24. Spike
+## 27. Spike
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
 | Slot 1 + Left-click | Tendril Strike | 6 tendrils stab a target within 6 blocks, slight pull | 3 per tendril (18 total) | 4s |
-| Slot 2 + Left-click | Tendril Burst | Spikes strike in a radius-4.5 ring, knock away | 7 | 10s |
+| Slot 2 + Left-click | Tendril Burst | Spikes burst out, hitting every enemy within 5.5 blocks and knocking them away | 7 | 10s |
 | Slot 3 + Left-click | Tendril Grasp | Grabs a target (14 blocks) and drags it in | 5 | 9s |
 | Slot 4 + Left-click | Tendril Wall | 7-spike wall in front of you, about 5s, Slowness III | 4 per 0.5s | 16s |
 | Slot 5 + Left-click | Tendril Storm (ultimate) | Keeps stabbing a target within 6 blocks for 2.4s | 2.5 per stab (up to 40) | 45s |
@@ -560,7 +633,7 @@ Every skill costs **XP**; every hit you land gives 1 XP back. A sidebar shows co
 - **Passive:** none.
 - **Special form / level up:** none.
 
-## 25. The End
+## 28. The End
 
 **How to get it:** fight the **Ender Dragon** boss and get the top score (damage dealt, +30 for the killing blow) to receive The End book. This power is not in the random pool.
 
@@ -576,22 +649,22 @@ Every skill costs **XP**; every hit you land gives 1 XP back. A sidebar shows co
 - **Passive:** none.
 - **Level up:** none.
 
-## 26. Thunder God
+## 29. Thunder God
 
-Many skills call **real** Minecraft lightning (about 5 damage per bolt).
+Thunder God's lightning is only the flash and thunder: **no fire, no damage to teammates**. Each bolt hits enemies within radius 3. **Takes no damage from Lightning skills.**
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
-| Slot 1 + Left-click | Triple Strike | 3 bolts at the aim point (24 blocks), slows | Lightning (usually about 5) | 5s |
-| Slot 2 + Left-click | Heaven's Wrath | 2s charge, 7 bolts over a 9×9 area (20 blocks) | Lightning | 18s |
-| Slot 3 + Left-click | Thunder Cage | 4s electric cage on the nearest target (8 blocks); escaping gets it struck and pulled back | 5 per 0.75s (30 total) | 20s |
-| Slot 4 + Left-click | Storm Step | 8-block dash, leaves 5 lightning traps for 3s | Lightning | 10s |
-| Slot 5 + Left-click | Divine Judgment | 3s charge, great strike at the aim point (30 blocks) plus 10 bolts around; launches, blinds | Lightning | 50s |
+| Slot 1 + Left-click | Triple Strike | 3 bolts at the aim point (24 blocks), slows | 9 per bolt (27 total) | 5s |
+| Slot 2 + Left-click | Heaven's Wrath | 2s charge, 7 bolts over a 9×9 area (20 blocks) | 14 per bolt | 18s |
+| Slot 3 + Left-click | Thunder Cage | 4s electric cage on the nearest enemy (8 blocks); leaving it gets a bolt and a drag back | 9 per 0.75s (54 total); +12 on escape | 20s |
+| Slot 4 + Left-click | Storm Step | Dash 8 blocks, leaving 5 lightning traps for 3s | 12 per trap | 10s |
+| Slot 5 + Left-click | Divine Judgment | 3s charge, a great bolt at the aim point (30 blocks) plus 10 around it; launches and blinds | Center 20–40; other bolts 14 | 50s |
 
-- **Passive:** lightning immunity; enemies next to you are shocked for 2 every 20s; dying with enemies nearby calls 10 bolts.
+- **Passive:** lightning immunity; enemies next to you are shocked for 6 every 20s; if you die with an enemy nearby, 10 bolts are called down (14 each).
 - **Special form / level up:** none.
 
-## 27. Twilight Mirage
+## 30. Twilight Mirage
 
 Much stronger at **night**.
 
@@ -613,7 +686,25 @@ Much stronger at **night**.
 - **Special form:** night form.
 - **Level up:** none.
 
-## 28. Water
+## 31. Vampire
+
+| Activation | Skill | Description | Damage | Cooldown |
+|---|---|---|---|---|
+| Slot 1 + Left-click | Blood Lance | Straight blood spear, drains 60% | 12 | 2.5s |
+| Slot 2 + Left-click | Crimson Dash | Charge forward, drains 50% | 11 | 8s |
+| Slot 3 + Left-click | Blood Nova | Blood ring out to 7 blocks, knockback, drains 40% | 10 | 12s |
+| Slot 4 + Left-click | Death Grip | Drags the nearest target (14 blocks) to you, slows it; heals 6 | 14 | 10s |
+| Slot 5 + Left-click | Bat Swarm | 8 bats fly out in a circle and blind; each hit heals 3 | 7 per bat | 14s |
+| Slot 6 + **Right-click** | Mist Form | 3s invisible, Speed III, Resistance V (practically invulnerable); bursts at the end | 8 | 20s |
+| Slot 7 + **Sneak** | Shadow Leap | Appear behind the target you look at (18 blocks), drains 50% | 14 (night 20) | 7s |
+| Slot 8 + Left-click | BLOOD MOON (ultimate, costs 20 XP points) | 10s of Strength III, Speed III, 80% lifesteal, pulls enemies every 2s; then a 7-block blast | 6 per pulse; blast 8–28 | 120s |
+
+- **Passive:** 8% lifesteal (15% at night); every 3 HP lost adds 1 damage to your hits (6s); when hit at ≤8 HP, stabs the nearest enemy for 10 and heals 8 (60s cooldown).
+- **Day / night:** at night Speed II, Strength and night vision; in daylight under open sky, Weakness.
+- **Special form:** Mist Form, Blood Moon.
+- **Level up:** none.
+
+## 32. Water
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -625,11 +716,25 @@ Much stronger at **night**.
 | Slot 6 + Left-click | Bubble Prison | Traps the nearest target within 7 blocks about 3s, Slowness VI + Weakness II | 8 | 18s |
 | Slot 7 + Left-click | Hydro Form | 4s as water: Speed III, no damage from entities, touching enemies blinds and slows; ends with a knockback burst | 2 per tick (about 14 real) + 5 at the end | 28s |
 
-- **Passive:** **Aqua Counter** reflects 6 damage with knockback (7s cooldown); cannot drown; puts out fire. In water: Speed II, Haste III, water breathing.
+- **Passive:** **Aqua Counter** reflects 6 damage with knockback (11s cooldown); cannot drown; puts out fire. In water: Speed II, Haste III, water breathing.
 - **Special form:** Hydro Form.
 - **Level up:** none.
 
-## 29. Wither
+## 33. Wind
+
+| Activation | Skill | Description | Damage | Cooldown |
+|---|---|---|---|---|
+| Slot 1 + Left-click | Gale Slash | Long-range wind blade, pierces and flings | 14 | 3s |
+| Slot 2 + Left-click | Cyclone | 3s whirlwind around you that pulls enemies in, then throws them up | 12 | 18s |
+| Slot 3 + Left-click | Wind Burst | Knockback and slow within 5 blocks | 6 | 8s |
+| Slot 4 + Left-click | Gale Step | Blink 7 blocks, leaving wind trails for 3s | 3 per tick (about 0.5s) | 10s |
+| Slot 5 + Left-click | Tempest | Storm at the aim point (20 blocks) for 6s: spins, blinds, slows | 4 per 0.75s (max 32) | 25s |
+| Slot 6 + **Right-click** | Sky Leap | Very high jump, then glide down | 0 | 14s |
+
+- **Passive:** Speed II, no fall damage.
+- **Special form / level up:** none.
+
+## 34. Wither
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -645,7 +750,7 @@ Much stronger at **night**.
 - **Special form:** Dark Resurrection fires by itself when you are hit at 2 HP or less.
 - **Level up:** none.
 
-## 30. Wood Dragon
+## 35. Wood Dragon
 
 | Activation | Skill | Description | Damage | Cooldown |
 |---|---|---|---|---|
@@ -669,12 +774,13 @@ Much stronger at **night**.
 
 These come from the code and have not been tested in game.
 
-1. **Real damage is lower than the code numbers** for fast multi-hit skills. Minecraft gives a target about 0.5s of damage immunity after a hit. Pulsar Beam ticks every 0.2s, so it lands about 7.5 instead of 20. Soul Drain and Hydro Form are affected too (Soul Drain still heals on every tick).
+1. **Real damage is lower than the code numbers** for fast multi-hit skills. Minecraft gives a target about 0.5s of damage immunity after a hit. Pulsar Beam ticks every 0.2s, so it lands about 7.5 instead of 20. Soul Drain, Hydro Form, Plasma Field, Ember Shield and the Gale Step trail are affected too (Soul Drain still heals on every tick).
 2. **Scrap Storm can destroy items.** After 3s the stripped item is put back into the main hand, overwriting whatever is held then. If the victim logs out before that, the item is lost.
 3. **Frost Slash** has the same immunity issue: three blades on one target land about 13, not 31.
 4. **Earth and Shockwave users can take fall damage** from their own slams; neither power blocks it.
 5. **Life Forest buffs enemies too.** Every living thing inside gets the healing and damage reduction.
 6. **Verdant Heal** says 6/12 HP in the code, but the loop runs twice as long, so it heals 12/24.
+7. **Lightning Shot cooldowns are reversed:** the normal (short) shot takes 12.5s, the Sneak (long) one only 5s. Not fixed yet.
 7. **Jump locking may backfire (needs testing).** Dragon Roar and Heaven Net use Jump Boost level 128 and Entangle uses -10 to stop jumping. On 1.21, level 128 may launch victims very high, and -10 may become Jump Boost I.
 8. **Tendril Burst** only hits enemies near the 4.5-block ring, not ones next to you.
 9. **Air's mid-air jumps may not work (needs testing)**, because the game does not normally register a jump press in the air.
