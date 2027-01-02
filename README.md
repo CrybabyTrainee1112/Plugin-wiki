@@ -758,7 +758,7 @@ Much stronger at **night**.
 | Slot 2 + Left-click | 木劍舞 Wood Sword Dance | 3 wooden blades in a row | 12 per blade (usually about 12 on one target) | 6s |
 | Slot 3 + Left-click | 天羅地網 Heaven Net | Radius-6 net at the aim point (20 blocks), roots about 3s, glowing | 4 × 3 = 12 | 20s |
 | Slot 4 + Left-click | 狂林衝 Wild Forest Rush | Charge, growing trees on the way, ends with a radius-3.5 burst | Ram 11, burst 5–15 | 14s |
-| Slot 5 + Left-click | 生命林 Life Forest | Radius-5 living forest for 5s: Regeneration II + Resistance I | 0 | 25s |
+| Slot 5 + Left-click | 生命林 Life Forest | Radius-5 living forest for 5s, only you and your /powerteam: Regeneration II + Resistance I | 0 | 25s |
 | Slot 6 + Left-click | 根王憤怒 Root King's Wrath | Root wave spreads 11 blocks, lifts enemies about 3s, then slams them | 30 | 60s |
 
 **Passive**
@@ -778,10 +778,5 @@ These come from the code and have not been tested in game.
 2. **Scrap Storm can destroy items.** After 3s the stripped item is put back into the main hand, overwriting whatever is held then. If the victim logs out before that, the item is lost.
 3. **Frost Slash** has the same immunity issue: three blades on one target land about 13, not 31.
 4. **Earth and Shockwave users can take fall damage** from their own slams; neither power blocks it.
-5. **Life Forest buffs enemies too.** Every living thing inside gets the healing and damage reduction.
-6. **Verdant Heal** says 6/12 HP in the code, but the loop runs twice as long, so it heals 12/24.
-7. **Lightning Shot cooldowns are reversed:** the normal (short) shot takes 12.5s, the Sneak (long) one only 5s. Not fixed yet.
-7. **Jump locking may backfire (needs testing).** Dragon Roar and Heaven Net use Jump Boost level 128 and Entangle uses -10 to stop jumping. On 1.21, level 128 may launch victims very high, and -10 may become Jump Boost I.
-8. **Tendril Burst** only hits enemies near the 4.5-block ring, not ones next to you.
-9. **Air's mid-air jumps may not work (needs testing)**, because the game does not normally register a jump press in the air.
-10. **Thunder God's lightning is real:** it also hits teammates and can start fires.
+5. **Verdant Heal** says 6/12 HP in the code, but the loop runs twice as long, so it heals 12/24.
+6. **Lightning Shot cooldowns are reversed:** the normal (short) shot takes 12.5s, the Sneak (long) one only 5s. Not fixed yet.
